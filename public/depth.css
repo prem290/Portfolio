@@ -1,0 +1,68 @@
+/* Portrait stage. The image keeps its original proportions. */
+.art{pointer-events:auto;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none}
+.scene{cursor:grab;touch-action:pan-y pinch-zoom;filter:drop-shadow(0 15px 16px rgba(26,53,134,.08))}
+.art.dragging .scene{cursor:grabbing}
+.track{fill:none}
+.track .band{stroke:url(#metal);stroke-width:5.2px}
+.track .glint{stroke:#f4fbff;stroke-width:1.3px;transform:translateY(-1.5px)}
+.track .band-shadow{stroke:#04174c;stroke-opacity:.24;stroke-width:5.2px;transform:translateY(2px)}
+.track.back{opacity:.84}
+.track.back .band{stroke-width:3.6px}
+.track.back .glint{stroke-width:1px;transform:translateY(1px)}
+.motion[hidden]{display:none}
+.motion{position:absolute;bottom:5%;right:5%;border:1px solid var(--line);background:var(--paper);color:var(--copy);box-shadow:0 3px 9px #223c820a;z-index:3}
+.motion .icon{width:16px;height:16px;stroke-width:3}
+.motion:hover{border-color:var(--wire)}
+.tech{
+ --tx:0px;--ty:0px;--pitch:-12deg;--yaw:20deg;--twist:0deg;
+ --face:linear-gradient(145deg,#fff,#f5f8ff 65%,#d9e3fc);
+ --edge:linear-gradient(125deg,#bdd2ef,#f9fdff 19%,#acc5ef 48%,#819cc9 70%,#dce8fc);
+ --edge-shadow:#2948803d;--rim:#f4f8ff;
+ rotate:none;animation:none;will-change:auto;box-shadow:none;
+ transform:translate3d(var(--tx),var(--ty),0) perspective(480px) rotateZ(calc(var(--r) + var(--twist))) rotateX(var(--pitch)) rotateY(var(--yaw));
+ transform-style:preserve-3d;pointer-events:none;border:none;background:none;
+}
+.tech .side,.tech:before,.tech:after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none}
+.tech .side{background:var(--edge);transform:translateZ(var(--z))}
+.tech .side:first-child{box-shadow:0 14px 24px var(--edge-shadow),0 5px 8px var(--edge-shadow)}
+.tech:before{background:var(--edge);transform:translateZ(-7px);box-shadow:0 7px 16px #03175617}
+.tech:after{background:var(--face);box-shadow:inset 1px 2px 2px var(--rim),inset 0 -2px 4px #18288b26;transform:translateZ(4px)}
+.tech svg{position:relative;transform:translateZ(6px);filter:drop-shadow(0 2px 1.3px #1c46891c)}
+.react{--pitch:17deg;--yaw:-23deg}
+.terminal{
+ --face:linear-gradient(155deg,#414e70,#172039 60%,#0b1428);
+ --edge:linear-gradient(100deg,#0a1531,#384e74 40%,#071126 74%,#1b2c4f);
+ --edge-shadow:#0317443d;--rim:#748bb9;--pitch:-16deg;--yaw:23deg;
+}
+[data-theme=dark] .tech{--edge-shadow:#0004}
+[data-theme=dark] .scene{filter:drop-shadow(0 20px 36px #124eff25)}
+
+/* A separate background and raised dashboard give each project two planes. */
+.card .cover{overflow:visible;perspective:1000px;isolation:auto;box-shadow:none;-webkit-tap-highlight-color:transparent}
+.depth-window,.dashboard{display:block;position:absolute;inset:0;pointer-events:none}
+.depth-window{
+ --turn:0deg;--tip:0deg;--lift:0px;--x:0px;--y:0px;--zoom:1;
+ overflow:hidden;border-radius:inherit;transform:rotateX(var(--tip)) rotateY(var(--turn)) translateZ(var(--lift));
+ transition:box-shadow .35s ease;box-shadow:0 1px 0 #0d21531a;
+}
+.card .cover svg,.card .cover:hover svg{transition:none;transform:none}
+.dashboard{transform:translate3d(var(--x),var(--y),0) scale(var(--zoom));transform-origin:50% 70%}
+.depth-window:after{
+ content:'';position:absolute;inset:0;
+ background:radial-gradient(ellipse at var(--gx,50%) var(--gy,0%),#ffffff59,transparent 63%);
+ opacity:var(--gleam,0);border-radius:inherit;box-shadow:inset 0 1px 0 #ffffff90
+}
+html[data-motion="on"] .card .cover:is(:hover,:focus-visible) .depth-window{box-shadow:0 18px 25px -14px #1b376b57,0 3px 0 #314f7926}
+html[data-motion="off"] .scene{cursor:default}
+html[data-motion="off"] .available i:after{animation:none}
+html[data-motion="off"] dialog[open]{animation:none}
+@media(max-width:760px){
+ .motion{width:36px;height:36px;bottom:3%;right:2%}
+ .tech .side:first-child{box-shadow:0 9px 14px var(--edge-shadow)}
+}
+@media(prefers-reduced-motion:reduce){
+ .motion{display:none}
+ .scene{cursor:default}
+}
+@media print{.motion{display:none}}
+

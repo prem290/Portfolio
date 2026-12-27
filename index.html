@@ -1,37 +1,247 @@
 <!doctype html>
-<html lang="en" class="dark scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mahendrakar Premkumar | AI/ML Engineer & Developer</title>
-    
-    <!-- Primary Meta Tags -->
-    <meta name="title" content="Mahendrakar Premkumar | AI/ML Engineer & Developer" />
-    <meta name="description" content="Computer Science & AI/ML student at Garden City University specializing in Agentic AI, RAG architectures, LLMs, and full-stack engineering." />
-    <meta name="keywords" content="Mahendrakar Premkumar, AI, Machine Learning, Agentic AI, RAG, Full Stack, Python, FastAPI, React, Garden City University" />
-    <meta name="author" content="Mahendrakar Premkumar" />
-    <meta name="theme-color" content="#0A0A0F" />
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Mahendrakar Premkumar | AI/ML Engineer & Developer" />
-    <meta property="og:description" content="Engineering Intelligent Systems. Building What's Next. Explore projects in Agentic AI, LLM systems, and full-stack engineering." />
-    <meta property="og:image" content="/images/profile.jpg" />
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:title" content="Mahendrakar Premkumar | AI/ML Engineer & Developer" />
-    <meta property="twitter:description" content="Engineering Intelligent Systems. Building What's Next." />
-    <meta property="twitter:image" content="/images/profile.jpg" />
-
-    <!-- Google Fonts: Space Grotesk & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  </head>
-  <body class="bg-[#0A0A0F] text-[#F5F5F7] selection:bg-[#8B5CF6]/30 selection:text-[#22D3EE] min-h-screen">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mahendrakar Premkumar — Software Developer</title>
+  <meta name="description" content="Bengaluru-based software developer studying AI and machine learning at Garden City University. Explore my AI, web development and data analysis projects.">
+  <link rel="icon" href="/assets/mp.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/assets/prem.jpg" as="image">
+  <script>try{if(localStorage.getItem('prem-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+  <link rel="stylesheet" href="/style.css?v=3">
+  <script src="/projects.js?v=3" defer></script>
+  <script src="/app.js?v=3" defer></script>
+  <link rel="stylesheet" href="/depth.css">
+  <script src="/depth.js" defer></script>
+</head>
+<body>
+<svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <symbol id="logo" viewBox="0 0 68 36"><path d="M4 32V5L17 21L30 5V32M40 32V6H51A8 8 0 0 1 51 22H40" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><circle cx="62.5" cy="29" r="3.7" fill="var(--blue)"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.2 6 7.5 5.8q1.3 1 2.6 0L21 6"/></symbol>
+  <symbol id="work" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m5-5-5 5-5-5M3 15v3.5A2.5 2.5 0 0 0 5.5 21h13a2.5 2.5 0 0 0 2.5-2.5V15"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13.3A9.3 9.3 0 0 1 10.7 3 9.1 9.1 0 1 0 21 13.3Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M2.5 6H22M2.5 12H22M2.5 18H22"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7A11.6 11.6 0 0 0 8.33 23.3c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.11-.75.41-1.27.74-1.56-2.57-.29-5.28-1.28-5.28-5.72 0-1.27.45-2.31 1.19-3.12-.12-.3-.52-1.48.12-3.08 0 0 .97-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.22-1.5 3.19-1.19 3.19-1.19.65 1.6.25 2.78.12 3.08a4.5 4.5 0 0 1 1.2 3.12c0 4.45-2.71 5.42-5.29 5.71.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.55A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3.1 1h17.8A2.1 2.1 0 0 1 23 3.1v17.8a2.1 2.1 0 0 1-2.1 2.1H3.1A2.1 2.1 0 0 1 1 20.9V3.1A2.1 2.1 0 0 1 3.1 1ZM4 9v11h3.35V9Zm1.66-5.45a1.96 1.96 0 1 0 .01 3.92 1.96 1.96 0 0 0-.01-3.92ZM9.6 9v11h3.37v-5.46c0-1.51.28-2.81 2.12-2.81 1.81 0 1.84 1.65 1.84 2.91V20h3.36v-6.04c0-2.97-.64-5.25-4.1-5.25-1.66 0-2.8.92-3.26 1.79h-.05V9Z"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5c0-1.4-.8-2-2-2H5a2 2 0 0 0-2 2v8c0 1.2.7 2 2 2"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+ </defs>
+</svg>
+<a href="#home" class="skip">Skip to content</a>
+<header>
+ <div class="wrap head">
+  <a href="#home" aria-label="Premkumar, home" class="brand"><svg aria-hidden="true"><use href="#logo"/></svg></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#home" aria-current="location">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="controls">
+    <button class="icon-btn theme" aria-label="Switch to dark mode"><svg class="icon"><use href="#moon"/></svg></button>
+    <a class="btn resume" href="/resume.pdf" download="Mahendrakar-Premkumar-Resume.pdf"><svg class="icon"><use href="#download"/></svg>Resume</a>
+    <button class="icon-btn menu" aria-controls="nav" aria-expanded="false" aria-label="Open navigation"><svg class="icon"><use href="#menu"/></svg></button>
+  </div>
+ </div>
+</header>
+<main>
+<section id="home" class="hero wrap" aria-label="Introduction">
+ <div class="intro">
+   <p class="available"><i></i>Open to internships</p>
+   <h1>Mahendrakar<br><span>Premkumar.</span></h1>
+   <p class="role">Software Developer <span>&amp;</span> <b>AI/ML Engineer</b></p>
+ </div>
+ <div class="art">
+   <div class="matrix"></div>
+   <svg class="scene" viewBox="0 0 600 570" role="img" aria-label="Mahendrakar Premkumar">
+    <defs>
+     <radialGradient id="disc" cx="32%" cy="25%" r="80%">
+       <stop stop-color="#719bff"/><stop offset=".35" stop-color="#3c73ff"/><stop offset=".68" stop-color="#1f54f6"/>
+       <stop offset=".86" stop-color="#0930c4"/><stop offset=".958" stop-color="#071e9d"/><stop offset="1" stop-color="#426bfc"/>
+     </radialGradient>
+     <radialGradient id="glaze" cx=".5" cy=".5" r=".5">
+       <stop offset=".8" stop-color="#85cfff" stop-opacity="0"/><stop offset=".968" stop-color="#659fff" stop-opacity=".18"/>
+       <stop offset=".995" stop-color="#cff4ff" stop-opacity=".64"/><stop offset="1" stop-color="#a5c4ff" stop-opacity=".4"/>
+     </radialGradient>
+     <radialGradient id="sky" cx=".25" cy=".1" r=".53">
+       <stop stop-color="#edfaff" stop-opacity=".64"/><stop offset=".28" stop-color="#88ceff" stop-opacity=".36"/>
+       <stop offset="1" stop-color="#78c1ff" stop-opacity="0"/>
+     </radialGradient>
+     <radialGradient id="blue-glass" cx=".31" cy=".21" r=".79">
+       <stop stop-color="white"/><stop offset=".13" stop-color="#bbf6ff"/><stop offset=".37" stop-color="#539dff"/>
+       <stop offset=".59" stop-color="#1e53f9"/><stop offset=".86" stop-color="#011e98"/><stop offset="1" stop-color="#4b89fe"/>
+     </radialGradient>
+     <radialGradient id="silver-glass" cx=".32" cy=".24" r=".8">
+       <stop stop-color="#ffffff"/><stop offset=".3" stop-color="#eef8ff"/><stop offset=".58" stop-color="#bacaff"/>
+       <stop offset=".79" stop-color="#526dc7"/><stop offset=".94" stop-color="#c2ebff"/><stop offset="1" stop-color="#f4fdff"/>
+     </radialGradient>
+     <linearGradient id="metal" gradientUnits="userSpaceOnUse" x1="-285" x2="285" y1="25" y2="25">
+       <stop stop-color="#5177e9"/><stop offset=".09" stop-color="#c4deff"/><stop offset=".25" stop-color="#7796ed"/>
+       <stop offset=".42" stop-color="#e4f4ff"/><stop offset=".56" stop-color="#abc9ff"/><stop offset=".74" stop-color="#ffffff"/>
+       <stop offset=".87" stop-color="#779aea"/><stop offset="1" stop-color="#4272db"/>
+     </linearGradient>
+     <clipPath id="globe"><circle r="214"/></clipPath>
+     <pattern id="dots" patternUnits="userSpaceOnUse" width="9" height="9"><circle cx="4.5" cy="4.5" r=".87" fill="white" opacity=".14"/></pattern>
+     <clipPath id="boundary"><path d="M86 0H514V305A214 214 0 0 1 86 305Z"/></clipPath>
+     <clipPath id="silhouette"><path d="M550 1512L573 1271Q530 1250 518 1136L492 930Q485 818 507 796Q552 741 578 745L663 720L728 706L735 703L760 656L768 652L772 611L753 567Q739 569 733 548Q717 537 720 513L710 474Q707 453 723 463L719 413L722 365Q733 311 780 282Q835 248 907 264Q949 273 984 318Q1004 348 1008 406L1002 453L993 484Q1015 468 1016 489L997 525Q993 550 982 553L977 579Q961 610 944 632L942 662L972 678L1005 749L1099 793L1137 808Q1162 835 1183 870L1186 901L1216 983Q1227 1007 1213 1155Q1232 1334 1189 1347Q1175 1357 1103 1355L1072 1371L1075 1512Z"/></clipPath>
+    </defs>
+    <g transform="translate(300 305)" aria-hidden="true">
+      <circle r="234" stroke="var(--wire)" stroke-dasharray="3 6" fill="none"/>
+      <g class="track back" transform="rotate(-30)">
+        <path class="band" d="M-280 0A284 115 0 0 1 280 0"/>
+        <path class="glint" d="M-280 0A284 115 0 0 1 280 0"/>
+        <g class="satellites"></g>
+      </g>
+      <circle r="214" fill="url(#disc)"/>
+      <g clip-path="url(#globe)">
+        <circle r="214" fill="url(#dots)"/>
+        <g class="globe-grid" transform="rotate(20)" stroke="#f0fcff" fill="none" stroke-width="1" stroke-opacity=".155">
+          <path class="latitudes"/><path class="meridians"/>
+        </g>
+        <circle r="214" fill="url(#sky)"/>
+        <circle r="214" fill="url(#glaze)"/>
+      </g>
+    </g>
+    <g clip-path="url(#boundary)">
+     <g transform="translate(-57 -67) scale(.415)" clip-path="url(#silhouette)">
+       <image href="/assets/prem.jpg" width="1512" height="1512" style="filter:grayscale(1) contrast(1.11) brightness(1.04)"/>
+     </g>
+    </g>
+    <g transform="translate(300 305)" aria-hidden="true">
+     <g class="track front" transform="rotate(-30)">
+      <path class="band-shadow" d="M280 0A284 115 0 1 1 -280 0"/>
+      <path class="band" d="M280 0A284 115 0 1 1 -280 0"/>
+      <path class="glint" d="M280 0A284 115 0 1 1 -280 0"/>
+      <g class="satellites"></g>
+     </g>
+    </g>
+    <g stroke="var(--blue)" opacity=".85" stroke-width="2"><path d="M71 250h16m-8-8v16M421 62h14m-7-7v14M445 506h16m-8-8v16"/></g>
+   </svg>
+   <div class="tech python" aria-hidden="true">
+    <svg viewBox="0 0 100 100"><defs><path id="pys" fill-rule="evenodd" d="M50 2C27 2 27 8 27 17v8h24v3H18C6 28 2 37 2 50s5 22 15 22h8V61c0-9 6-14 15-14h21c7 0 12-5 12-12V16C73 6 66 2 50 2ZM37 10a4 4 0 1 1 0 8 4 4 0 1 1 0-8Z"/></defs><use href="#pys" fill="#326e9d"/><use href="#pys" fill="#ffc939" transform="rotate(180 50 50)"/></svg>
+   </div>
+   <div class="tech react" aria-hidden="true">
+    <svg viewBox="-25 -25 50 50" fill="none" stroke="#0aa8d7" stroke-width="2.1"><circle r="4" fill="#0aa8d7" stroke="none"/><ellipse rx="23" ry="8.6"/><ellipse rx="23" ry="8.6" transform="rotate(60)"/><ellipse rx="23" ry="8.6" transform="rotate(-60)"/></svg>
+   </div>
+   <div class="tech terminal" aria-hidden="true"><svg class="icon"><use href="#code"/></svg></div>
+   <button class="icon-btn motion" type="button" hidden aria-label="Pause 3D effects" title="Pause 3D effects">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+   </button>
+ </div>
+ <div class="hero-body">
+   <p class="summary">I build AI agents and full-stack web apps with Python, FastAPI and React.</p>
+   <div class="actions">
+     <a class="btn primary" href="#projects"><svg class="icon"><use href="#work"/></svg>View projects</a>
+     <a class="btn outline" href="#contact"><svg class="icon"><use href="#mail"/></svg>Get in touch</a>
+   </div>
+   <div class="social">
+    <a href="https://github.com/prem290" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="icon"><use href="#github"/></svg></a>
+    <a href="https://www.linkedin.com/in/mahendrakar-premkumar-69a33b3a7/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="icon"><use href="#linkedin"/></svg></a>
+    <div class="location"><svg class="icon"><use href="#pin"/></svg>Bengaluru, India</div>
+   </div>
+ </div>
+</section>
+<section class="wrap section projects" id="projects">
+  <div class="section-heading">
+    <h2>Selected projects<span>.</span></h2>
+    <a class="text-link" aria-label="All repositories" href="https://github.com/prem290?tab=repositories" target="_blank" rel="noopener"><svg class="icon"><use href="#github"/></svg>All repositories</a>
+  </div>
+  <div class="project-grid" id="cards"></div>
+  <noscript><p><a href="https://github.com/prem290/multi-agent-financial-research-system">Multi-Agent Financial Research System</a> · <a href="https://github.com/prem290/RankMind-AI-SEO-Agent">RankMind AI</a> · <a href="https://github.com/prem290/ECommerce-Sales-Analysis">Olist Sales Analysis</a> · <a href="https://github.com/prem290/smart-Praking-System">Smart Parking System</a></p></noscript>
+</section>
+<section class="wrap section split-section" id="experience">
+ <div><h2>Experience<span>.</span></h2></div>
+ <div class="history">
+  <article>
+   <div class="job"><h3>Infosys Springboard</h3><time>Jul – Sep 2026</time></div>
+   <h4>Artificial Intelligence Intern</h4>
+   <p>I helped connect AI agents to a FastAPI backend so they could share data and analyse company reports.</p>
+   <button class="text-link" data-detail="0">Explore the project</button>
+  </article>
+  <article>
+   <div class="job"><h3>Acetutor Agilix</h3><time>Jul – Aug 2026</time></div>
+   <h4>AI/ML Intern</h4>
+   <p>I helped build machine learning models in Python.</p>
+  </article>
+  <article>
+   <div class="job"><h3>Pluto Academy</h3><time>Jun – Jul 2026</time></div>
+   <h4>Data Analytics Intern</h4>
+   <p>I cleaned data with Pandas and NumPy, then plotted trends with Matplotlib and Seaborn.</p>
+   <h4>AI/ML Intern</h4>
+   <p>I applied machine learning techniques in small projects.</p>
+  </article>
+ </div>
+</section>
+<section class="wrap section split-section" id="about">
+ <div><h2>About me<span>.</span></h2></div>
+ <div class="bio">
+  <p class="lead">I study computer science at Garden City University in Bengaluru. I work with Python on the backend and React on the frontend.</p>
+  <p>I’m especially interested in how AI agents use past experiments and documents to explain their answers.</p>
+  <div class="academic"><span class="education-label">Education</span><h3>B.Tech in Computer Science &amp; Engineering</h3>
+   <p>AI &amp; Machine Learning<span class="university">Garden City University</span></p>
+   <p class="degree">2024 – 2028 <span>CGPA 9.33 / 10</span></p>
+  </div>
+  <details open>
+    <summary>Technical skills</summary>
+    <dl>
+     <dt>Languages</dt><dd>Python, JavaScript, C++, Java, C, SQL</dd>
+     <dt>AI &amp; data</dt><dd>LLMs, retrieval-augmented generation (RAG), AI agents, Hugging Face, Pandas, NumPy</dd>
+     <dt>Web development</dt><dd>React, Node.js, FastAPI, Flask, REST APIs, HTML, CSS</dd>
+     <dt>Storage &amp; tools</dt><dd>MySQL, MongoDB, Git, GitHub, Google Cloud, CI/CD, Kubernetes</dd>
+    </dl>
+  </details>
+  <details>
+   <summary>Leadership &amp; community</summary>
+   <ul class="entries">
+    <li><strong>Research &amp; Innovation Lead · Wiki Tech Club</strong><p>I help students plan research initiatives and collaborate on technical projects.</p></li>
+    <li><strong>Technical Team Member · OSCode GCU Chapter</strong><p>I support technical workshops, campus events and open-source activities.</p></li>
+    <li><strong>Advisory Associate · The GenZenius</strong><p>I contribute to planning and project coordination.</p></li>
+   </ul>
+  </details>
+  <details>
+   <summary>Selected certifications</summary>
+   <ul class="entries courses">
+    <li>Deep Learning for Developers <small>Infosys Springboard</small></li>
+    <li>OpenAI GPT-3 for Developers <small>Infosys Springboard</small></li>
+    <li>Front-End Web Developer <small>Infosys Springboard</small></li>
+    <li>Database Management &amp; Microsoft Fabric SQL <small>Udemy</small></li>
+    <li>Design Thinking for Innovators <small>Coursera</small></li>
+    <li>Automata and Computability <small>BITS Pilani / Coursera</small></li>
+   </ul>
+  </details>
+ </div>
+</section>
+<section id="contact">
+ <div class="wrap contact-inner">
+  <div>
+   <h2>Get in touch<span>.</span></h2>
+   <p>I’m looking for internships in software development and AI. If you’re hiring or have a project in mind, let’s talk.</p>
+   <div class="email">
+    <a href="mailto:premkumar08012005@gmail.com">premkumar08012005<wbr>@gmail.com</a>
+    <button class="icon-btn" id="copy-email" title="Copy email address" aria-label="Copy email address"><svg class="icon"><use href="#copy"/></svg></button>
+   </div>
+   <span id="copied" role="status"></span>
+  </div>
+  <div class="elsewhere">
+    <a href="https://github.com/prem290" target="_blank" rel="noopener"><svg class="icon"><use href="#github"/></svg>GitHub</a>
+    <a href="https://www.linkedin.com/in/mahendrakar-premkumar-69a33b3a7/" target="_blank" rel="noopener"><svg class="icon"><use href="#linkedin"/></svg>LinkedIn</a>
+    <a href="/resume.pdf" download="Mahendrakar-Premkumar-Resume.pdf"><svg class="icon"><use href="#download"/></svg>Resume</a>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Mahendrakar Premkumar</span><a href="#home">Back to top</a></div></footer>
+<dialog id="project" aria-labelledby="project-title">
+ <form method="dialog"><h2 id="project-title"></h2><button class="icon-btn" aria-label="Close project" autofocus><svg class="icon"><use href="#close"/></svg></button></form>
+ <div id="project-body"></div>
+</dialog>
+</body>
 </html>
